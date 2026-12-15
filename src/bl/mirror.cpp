@@ -18,7 +18,7 @@ void Mirror::onEncoderEdge()
     if (!enabled_ || steps == 0)
         return;
 
-    servo_.moveSteps(steps);
+    servo_.moveSteps(-steps);
 }
 
 bool Mirror::enabled() const
